@@ -13,9 +13,9 @@ Tick an item by changing `- [ ]` to `- [x]`. On GitHub, edit the file and commit
 
 ## Contents
 
-- [ ] [Module 1: Networking Fundamentals](#module-1)
-- [ ] [Module 2: OSI Model](#module-2)
-- [ ] [Module 3: TCP/IP Model](#module-3)
+- [X] [Module 1: Networking Fundamentals](#module-1)
+- [X] [Module 2: OSI Model](#module-2)
+- [X] [Module 3: TCP/IP Model](#module-3)
 - [ ] [Module 4: IPv4 Addressing](#module-4)
 - [ ] [Module 5: Subnetting and CIDR](#module-5)
 - [ ] [Module 6: IPv6 Addressing](#module-6)
